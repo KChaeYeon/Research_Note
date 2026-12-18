@@ -1,0 +1,232 @@
+{
+  "date": "2026-05-25",
+  "project": "Sleep_InfraSlow_RSP",
+  "session_overview": "NREM 수면 중 호흡·EEG·CSF dynamics 간 infra-slow coupling을 다루는 논문 Discussion 섹션 P1~P5 전반에 걸쳐 비평, 참고문헌 검증, 수정본 작성을 수행한 세션. 핵심 제약: 보수적 인용 기준(PubMed 검증 필수), 인과관계 주장 금지, LC-NE 근거는 설치류 한정으로 명시.",
+  "writing_constraints": [
+    "모든 문장은 PubMed 검증 가능한 논문만 인용",
+    "호흡이 CSF를 drive한다는 표현 금지 — 가능성 제시 톤 유지",
+    "LC-NE 근거는 '설치류에서 도출' 명시 필수",
+    "PAC 결과는 statistical association만 — causality 주장 금지",
+    "3.2× PAC 증폭 수치는 P1에서만 제시, 반복 금지",
+    "1.4× PAC 비교는 P3b에서만 서술"
+  ],
+  "original_discussion": {
+    "note": "원본 Discussion은 Mauscript_ver14_cy.docx에 저장된 한국어/영어 혼합 rough draft. 아래는 각 파트의 핵심 원본 내용 요약.",
+    "P1_original_english": "This study demonstrated that infra-slow respiratory rhythm is temporally aligned with the CSF flow... [원본 영문 opening paragraph — RVT/EEG 10초 선행, 3.2× PAC, 1.4× PAC 비교 기술. 'extending established CSF-BOLD-EEG framework' 중복 표현 포함]",
+    "P2_original_korean": "NREM 수면 특이적 다중 신호 동기화 파트. 원본 문제점: (1) '관찰된...관찰된' 문법 오류, (2) '형성될 수 없고' 절대적 표현 과잉, (3) de Zambotti 2018 인용 부적절, (4) 3.2× 수치 반복.",
+    "P3_original_korean": "Infra-slow rhythm의 physiological meaning. LC-NE 가설 중심. 원본 문제점: (1) 설치류/인간 구분 불명확, (2) 동물→인간 외삽 경고 부족, (3) 기계적 경로 논의가 P3b와 중복.",
+    "P3b_original_korean": "RVT vs EEG — '어느 것이 먼저인가' 섹션. 원본 문제점: (1) 질문 제기 후 명시적 답변 부재, (2) 'Iot J 2014' 오타(→Ito J 2014), (3) Zelano 2016 이중 인용, (4) 마지막 문장이 P4와 중복.",
+    "P4_original_korean": "Respiratory phase as glymphatic metric. 원본 문제점: (1) 인용 스타일 불일치(숫자 vs author-year), (2) 3.2× 수치 3번째 반복, (3) glymphatic coupling 근거 인용 부재.",
+    "P5_original_korean": "Study Limitations and Directions. 원본 rough notes 수준으로 본격 작성 미완료."
+  },
+  "critical_review_summary": {
+    "overall_structure": "교수님 bullet point 8개 항목 모두 반영됨. 전체 논리 구조(결과→기전→경로비교→임상)는 적절.",
+    "major_issues": [
+      "P1: 'extending established CSF-BOLD-EEG framework' 중복 표현(문장3, 문장7)",
+      "P1: broadband EEG에 Fultz 2019 인용 부적절 — Fultz는 delta-band 특이적",
+      "P2: '관찰된...관찰된' 문법 오류",
+      "P2: '형성될 수 없고' 과도하게 절대적 표현",
+      "P2: de Zambotti 2018 인용 목적 불일치",
+      "P3: LC-NE 주장에 설치류 출처 명시 불충분",
+      "P3: 기계적 경로 논의가 P3b와 내용 중복",
+      "P3b: 섹션 제목의 질문('어느 것이 먼저?')에 명시적 답변 없음",
+      "P3b: 'Iot J et al., 2014' 오타 — Ito J et al., 2014(PMID 24686563) 확정",
+      "P3b: Zelano 2016 동일 단락 이중 인용",
+      "P3b: 마지막 문장이 P4 첫 문장과 동일 주장 반복",
+      "P4: 인용 스타일 불일치(숫자/author-year 혼용)",
+      "P4: 3.2× 수치 3번 반복(P1, P2, P4)",
+      "P4: OSA coupling 교란 주장에 직접 근거 부재"
+    ],
+    "citation_corrections": {
+      "Iot_J_2014": "오타 → Ito J et al., 2014, Nat Commun, PMID 24686563",
+      "Zelano_2016": "PMID 27927961 (27927957 아님)",
+      "Teng_2025_multi_neuromodulator": "PubMed 미검증 — 삭제, Kjaerby 2022 + Osorio-Forero 2024로 대체",
+      "Lim_2025": "[62] Lim S et al., Nat Commun 16:11499 (2025) — 임석빈 박사 논문, 기존 ref list에 존재 확인",
+      "Hauglund_2025": "Cell 2025 확인됨 — ref [43]"
+    }
+  },
+  "revised_drafts": {
+    "P1": {
+      "subtitle": "(No subtitle — Opening Paragraph)",
+      "english": "This study demonstrated that infra-slow respiratory rhythm is temporally aligned with the CSF flow, cerebral hemodynamic, and neural oscillations that emerge during human NREM sleep. Consistent with prior work [Fultz et al., 2019], we observed prominent large-amplitude CSF flow oscillations in the infra-slow frequency range (0.016–0.036 Hz) during NREM sleep, accompanied by temporally aligned −d/dt GM BOLD fluctuations [Fultz et al., 2019]. Extending this established CSF–BOLD–EEG coupling framework, the present study additionally demonstrated that broadband EEG power changes and RVT fluctuations were synchronized with these sleep-associated infra-slow dynamics. Time-locked analysis of 2,719 CSF flow peaks revealed that both RVT and broadband EEG power reached their maxima approximately 10 s prior to the CSF flow peak, while −d/dt GM BOLD was nearly synchronous with CSF flow. PAC analysis demonstrated that the infra-slow respiratory phase was significantly coupled with CSF flow amplitude, with this coupling being 3.2-fold stronger during NREM sleep than during wakefulness. Within the same infra-slow frequency band, respiratory phase–CSF amplitude coupling was 1.4-fold stronger than coupling derived from the EEG delta-amplitude envelope phase. Together, these findings suggest that infra-slow respiratory rhythm may represent an additional physiological signal temporally associated with the multimodal oscillatory dynamics of sleep-dependent CSF flow, raising the possibility that respiratory monitoring could serve as a non-invasive correlate of these dynamics.",
+      "key_changes": [
+        "broadband EEG에서 Fultz 2019 인용 분리 — Fultz는 CSF+BOLD만 귀속, broadband EEG는 본 연구 신규 관찰",
+        "'extending established CSF-BOLD-EEG framework' 중복 표현 제거(문장7에서 삭제)",
+        "마지막 문장: 단순 요약 반복 → 임상 함의 연결 결론으로 전환"
+      ]
+    },
+    "P2": {
+      "subtitle_selected": "NREM Sleep as a Permissive State for Multi-System Physiological Synchrony",
+      "subtitle_alternatives": [
+        "Sleep-State Transition Gates Multi-System Physiological Coupling",
+        "Brainstem-Mediated Disinhibition Enables Cross-System Oscillatory Synchrony during NREM Sleep"
+      ],
+      "korean": "본 연구에서 확인된 NREM 수면 특이적 다중 신호 동기화는, 수면 상태로의 전환 시 발생하는 생리적 조절 방식의 근본적 변화를 반영한다 [Phillipson, 1978]. 깨어 있는 동안, 호흡, 신경 활동, 혈관 긴장도는 각각 수의적 행동, 감각 자극, 외부 입력, 주의 집중 등 서로 독립적인 요인에 의해 끊임없이 조절된다 [Shea, 1996; Brown et al., 2012]. 각 시스템이 서로 독립적인 조절 입력에 따라 각자의 시간 규모로 작동하기 때문에, 각성 상태에서 이들 사이의 지속적인 시간적 동기화는 유지되기 어렵다 [Steriade, 2006].\n\n반면 NREM 수면으로의 전환은 이러한 조건을 근본적으로 변화시킨다. 뇌간 자율신경 회로가 호흡, 심혈관 기능, 혈관 긴장도를 주도적으로 조절하게 되며 [Phillipson, 1978; Benarroch, 2018; Brown et al., 2012], 여러 시스템이 공통된 조절 기반의 영향 아래 기능적으로 동기화된다 [Saper et al., 2010; Karalis and Sirota, 2022]. 피질 신경 활동은 동기화된 서파 진동으로 전환되고 [Steriade et al., 1993], 호흡은 규칙적인 패턴으로 안정화되며 [Phillipson, 1978; Skatrud and Dempsey, 1983], 자율신경계는 부교감신경 우위로 재편된다 [Somers et al., 1993; Cabiddu et al., 2012]. NREM 수면 중 뇌 전반의 vasomotor 및 호흡성 박동 파워가 각성 시보다 유의하게 증가하며 [Helakari et al., 2022], 신경-혈관-CSF 결합은 상태 의존적 특성을 보인다 [Fultz et al., 2019; Vijayakrishnan Nair et al., 2023].",
+      "key_changes": [
+        "'관찰된...관찰된' 문법 오류 수정",
+        "'형성될 수 없고' → '유지되기 어렵다'로 완화",
+        "Benarroch 2018 복원, Brown et al. 2012 / Saper et al. 2010 추가",
+        "de Zambotti 2018 인용 제거",
+        "P2 마지막 문장에서 3.2× 수치 삭제"
+      ]
+    },
+    "P3": {
+      "subtitle_selected": "Cross-System Infra-Slow Frequency Convergence Points to a Common Brainstem Oscillatory Drive",
+      "subtitle_alternatives": [
+        "Infra-Slow Multi-System Synchrony: A Putative Brainstem Neuromodulatory Basis",
+        "Locus Coeruleus Infra-Slow Dynamics as a Candidate Pacemaker for Multi-System Sleep Coupling"
+      ],
+      "korean": "본 연구에서 호흡의 infra-slow oscillation이 NREM 수면 중 CSF amplitude와 통계적으로 연동된다는 관찰은, 동일한 ~0.02 Hz 주파수 대역이 수면 중 다수의 독립적 생리계에 걸쳐 수렴한다는 보다 광범위한 현상과 맥락을 같이한다. 인간 NREM 수면에서 EEG의 infra-slow fluctuation은 수면 방추(sleep spindle) 및 서파(slow wave)의 주기적 발생과 결합되어 있으며 [Lázár et al., 2019], infra-slow 주기의 신경 활동과 심장 리듬 간의 협응적 진동이 포유류 수면 중 수면의 취약성 및 offline 기간을 표지하는 것으로 보고된 바 있다 [Lecci et al., 2017]. 인간 NREM 수면 중 뇌 전반에 걸친 vasomotor 및 호흡성 맥동(pulsation) 역시 이 infra-slow 대역에서 관찰된다 [Helakari et al., 2022].\n\n이러한 다중 생리계 수렴의 공통 조율자(common pacemaker)로서, locus coeruleus(LC)의 norepinephrine(NE) 분비가 주목받고 있다. 설치류 연구에서 LC-NE 활동은 NREM 수면 중 ~40–50초 주기(~0.02 Hz)의 infra-slow oscillation을 보이며 [Kjaerby et al., 2022; Osorio-Forero et al., 2024], 이 NE 진동이 혈관의 서맥성 수축(vasomotion)을 구동함으로써 perivascular space를 통한 glymphatic clearance를 촉진한다는 제안이 설치류에서 이루어진 바 있다 [Hauglund et al., 2025; van Veluw et al., 2020]. LC-NE oscillation의 진폭은 피질 수면 진동의 크기 및 기억 강화 효율과도 연관되는 것으로 설치류에서 보고되었다 [Kjaerby et al., 2022]. 그러나 이러한 LC-NE 관련 증거의 대부분은 설치류 모델에서 도출되었으며, 인간에서 LC-NE infra-slow oscillation을 비침습적으로 직접 측정하는 방법은 현재 존재하지 않는다. 따라서 LC-NE를 다중 생리계 infra-slow 수렴의 공통 조율자로 해석하는 것은 현 단계에서 가설적 수준에 머물며, 인간 대상 검증이 요구된다.\n\n본 연구에서 호흡의 infra-slow phase modulation이 ~0.02–0.03 Hz 대역에 집중되어 있다는 결과는, 이 주파수 범위가 내인성 뇌혈관 리듬 및 신경조절물질 oscillation의 고유 주파수와 중첩됨을 시사한다. 이러한 주파수 중첩은 호흡의 infra-slow 변동이 단순한 환기 패턴을 넘어 다중 생리계의 공조 프로세스와 기능적으로 공명(resonate)하거나 동반 발생할 가능성을 제기한다. 다만, 이 공명이 상위 조절자의 공통 하위 반영인지, 혹은 독립적 신호들 간의 우연한 주파수 일치인지는 현재 관찰 기반 데이터만으로는 결론지을 수 없다.",
+      "key_changes": [
+        "LC-NE 근거 전체에 '설치류에서' 수식어 일관 명시",
+        "Teng 2025(미검증) 삭제 → Kjaerby 2022 + Osorio-Forero 2024로 대체",
+        "기계적 경로 논의 P3b로 완전 이관",
+        "마지막 단락: 관찰 기반 한계 명확화"
+      ]
+    },
+    "P3b": {
+      "subtitle_selected": "Respiration Exhibits Stronger Phase-Amplitude Coupling with CSF Dynamics than EEG Delta Activity",
+      "subtitle_alternatives": [
+        "Temporal Precedence and Coupling Magnitude Favor Respiration as the Primary Correlate of CSF Inflow"
+      ],
+      "korean": "본 연구에서 RVT와 광대역(broadband) EEG power는 모두 CSF flow peak보다 약 10초 앞서 최대에 도달하였다. 이러한 시간적 선행(temporal precedence)은 호흡 및 신경 활동의 변동이 CSF 동태의 변화에 선행함을 시사하는 관찰이나, 단면적 시계열 분석만으로는 이들 신호 간의 인과적 방향성(causal directionality)을 확인할 수 없다.\n\n호흡과 CSF 동태 간 결합의 가능한 기전으로, 깊은 호흡이 흉강 내압 및 정맥 귀환(venous return)을 변화시킴으로써 두개 내 혈류 및 CSF 유입에 영향을 줄 수 있다는 증거가 존재한다. 각성 상태에서 심호흡이 두개경막 CSF 유동을 증폭시킨다는 MRI 기반 관찰이 보고된 바 있으며 [Dreha-Kulaczewski et al., 2015; Dreha-Kulaczewski et al., 2017], 호흡 변화가 대뇌 혈류 관류에 영향을 미친다는 점은 fMRI 및 TCD 연구에서 일관되게 지지된다 [Birn et al., 2006; Wise et al., 2004]. 나아가, 호흡 리듬이 신경 활동 자체를 조율할 수 있다는 증거도 축적되고 있다. 인간에서 비강 호흡 위상이 해마 및 피질의 신경 진동을 조절함이 보고되었고 [Zelano et al., 2016], 설치류에서 호흡 리듬이 해마 theta oscillation과 결합됨이 관찰되었으며 [Ito et al., 2014], 최근 연구에서는 호흡과 신피질 slow oscillation 간의 위상 결합이 보고되었다 [Karalis & Sirota, 2022]. 이러한 근거들은 광대역 EEG power의 infra-slow 변동이 호흡 infra-slow oscillation의 하위 반영(downstream correlate)일 가능성을 제기한다. 또한 Lim et al. (2025)은 수면 중 호흡-CSF 결합이 두개 내 유체 역학에 미치는 영향을 보고하였으며, 본 연구 결과와 수렴하는 맥락을 제공한다 [Lim et al., Nat Commun, 2025].\n\n본 연구에서 호흡의 infra-slow phase는 EEG delta power의 infra-slow phase보다 CSF flow amplitude와 약 1.4배 더 강한 위상-진폭 결합(PAC)을 나타내었다(Figure 4 참조). 이는 호흡 infra-slow oscillation이 EEG delta 활동에 비해 CSF 동태의 통계적으로 더 강력한 연동 지표임을 시사한다. 그러나 PAC 분석은 신호 간 통계적 연관성을 정량화할 뿐이며, 결합 크기의 차이가 기계적 인과관계를 의미하지는 않는다. 시간적 선행 및 PAC 결합 크기만으로 호흡과 EEG delta 간의 인과 순서를 결정하거나, 이들 신호와 CSF 동태 사이의 인과적 경로를 확정하는 것은 현재 관찰 데이터의 범위를 넘어선다.",
+      "key_changes": [
+        "Ito J et al. 2014 오타 수정 (원본 'Iot J 2014' → 'Ito et al. 2014'), PMID 24686563 확인",
+        "Zelano 2016 이중 인용 제거 — P3b에만 유지",
+        "P4 중복 glymphatic 언급 삭제",
+        "PAC causality 한계를 P3b 마지막 단락으로 이동 (사용자 요청)",
+        "1.4× 수치를 Figure 4와 명시적으로 연결",
+        "Lim et al. Nat Commun 2025 (임석빈 박사) 중간 단락에 추가",
+        "Dreha-Kulaczewski 2015/2017 — deep breathing→CSF 근거 추가",
+        "broadband EEG가 호흡 downstream일 가능성 흐름으로 재구성"
+      ]
+    },
+    "P4": {
+      "subtitle_selected": "Toward Non-Invasive Glymphatic Monitoring: Respiratory–EEG Coupling as a Candidate Index",
+      "subtitle_alternatives": [
+        "Respiratory Infra-Slow Coupling as a Candidate Non-Invasive Proxy for Glymphatic Assessment"
+      ],
+      "korean": "앞서 서술한 호흡–EEG–CSF 간 infra-slow 결합 패턴은, 수면 중 glymphatic clearance를 비침습적으로 평가하기 위한 후보 지표(candidate index)의 가능성을 제기한다. Glymphatic 기능 평가의 현행 gold standard는 Gd 조영 MRI(gadolinium-enhanced MRI)로, 이는 뇌 perivascular 공간을 통한 CSF 유입과 interstitial fluid 교환을 직접 시각화할 수 있으나 [Iliff et al., 2012], 침습적 조영제 투여와 고해상도 MRI 스캐너를 요구한다는 근본적 제약이 있다 [Tarasoff-Conway et al., 2015; PMID 26195256]. 이에 대한 비침습적 대안으로 DTI-ALPS(diffusion tensor image analysis along the perivascular space) 지수가 제안되었으며 [Taoka et al., 2017; PMID 28197821], 이는 확산 텐서 영상에서 perivascular 공간 방향의 물 확산 이방성을 정량화함으로써 glymphatic 활동의 간접 지표로 활용되고 있다. 그러나 DTI-ALPS 역시 MRI 인프라를 필요로 하며 수면 중 실시간 모니터링에는 적합하지 않다.\n\n본 연구에서 관찰된 호흡 infra-slow PAC 지표는, 표준 PSG(polysomnography) 또는 웨어러블 호흡·EEG 센서를 이용하여 수면 중 glymphatic 결합 강도를 실시간으로 추적하는 접근법의 이론적 근거를 제공할 수 있다. PSG는 임상적으로 광범위하게 사용되며 별도의 영상 장비 없이 시행 가능하다는 점에서, 호흡–EEG infra-slow PAC 지표가 임상 접근성이 높은 glymphatic 평가 수단으로 발전할 가능성이 있다. 다만, 이 가능성이 실현되기 위해서는 호흡–EEG PAC와 직접적 glymphatic 측정값(Gd-MRI 또는 DTI-ALPS) 간의 상관관계를 동시에 검증하는 연구가 선행되어야 하며, 현재 본 연구 데이터만으로 이러한 대응 관계를 확립할 수 없다.\n\n임상적 적용 가능성과 관련하여, 폐쇄성 수면무호흡(OSA)은 간헐적 저산소증 및 수면 분절로 인해 수면 중 호흡 패턴의 infra-slow 일관성이 저하될 것으로 예상되나, OSA 환자에서 호흡–CSF 결합이 실제로 감소하는지는 직접적 근거가 부재하다. 정상 노화 과정에서 DTI-ALPS 지수 및 glymphatic 효율이 감소한다는 보고가 있으며 [Taoka et al., 2017], 알츠하이머병 등 신경퇴행성 질환에서 glymphatic dysfunction이 tau 및 amyloid 축적과 연관될 가능성이 제기된다 [Iliff et al., 2014; PMID 25471560; Kress et al., 2014; PMID 25204284]. 이러한 임상 집단에서 호흡–EEG infra-slow PAC의 변화 양상을 탐색하는 것은 향후 연구의 가치 있는 방향이 될 수 있다. 그러나 현 단계에서 이들 임상 조건과 본 연구 지표 간의 직접적 연관성은 확인되지 않았으며, 이를 과도하게 주장하는 것은 근거를 초과한다.",
+      "english_draft_available": true,
+      "key_changes": [
+        "인용 스타일 author-year 방식으로 통일 + PMID 병기",
+        "P4에서 3.2× 수치 완전 삭제 (P1 전용)",
+        "Gad-MRI 근거: Iliff 2012 + Tarasoff-Conway 2015 추가",
+        "DTI-ALPS: Taoka 2017 PMID 28197821 확인 후 인용",
+        "OSA 직접 근거 부재 명시",
+        "PSG 기반 임상 적용 가능성 — 검증 필요 조건 명시"
+      ]
+    },
+    "P5": {
+      "subtitle": "Study Limitations and Directions for Future Research",
+      "korean_key_points": [
+        "본 연구는 fMRI-기반 CSF flow 측정과 동시 EEG·호흡 기록을 활용하였으나, glymphatic clearance(노폐물 제거)를 직접 측정한 것이 아님 — 관찰된 결합 패턴이 실제 glymphatic 효율을 반영하는지는 미확인",
+        "PAC 분석은 신호 간 통계적 연관성만을 정량화하며, 인과 관계(causality) 또는 기계적 경로를 확립하지 않는다",
+        "LC-NE를 infra-slow pacemaker로 제안하는 근거는 전적으로 설치류 모델에서 도출되었으며, 인간에서 LC-NE infra-slow oscillation을 비침습적으로 직접 측정하는 수단이 현재 존재하지 않음",
+        "단면(cross-sectional) 연구 설계로 인해 수면의 질 변화, 노화, 임상 조건에 따른 결합 패턴 변화를 추적할 수 없음",
+        "향후 연구 방향: (1) DTI-ALPS + 동시 PSG 병행 — glymphatic 지표와 호흡-EEG PAC 간 직접 상관 검증, (2) 설치류 침습 모델 — LC-NE infra-slow oscillation과 CSF dynamics 간 인과 경로 규명, (3) 호흡 개입 실험(deep breathing protocol) — 각성 및 수면 중 호흡 조작이 CSF 유입 및 PAC에 미치는 영향 측정, (4) OSA·노화·신경퇴행성 질환 코호트 연구 — 임상 집단에서 결합 패턴 변화 탐색"
+      ]
+    }
+  },
+  "new_citations_added": [
+    {
+      "citation": "Ito J et al. Nat Commun 2014",
+      "pmid": "24686563",
+      "doi": "10.1038/ncomms4572",
+      "used_in": ["P3b"],
+      "note": "원본 초고 'Iot J 2014' 오타 수정 — 저자명 Ito J 확인"
+    },
+    {
+      "citation": "Zelano C et al. J Neurosci 2016",
+      "pmid": "27927961",
+      "doi": "10.1523/JNEUROSCI.2586-16.2016",
+      "used_in": ["P3b"],
+      "note": "PMID 27927961 확인 (초고의 27927957은 오기). P3b에만 단일 인용"
+    },
+    {
+      "citation": "Karalis N & Sirota A. Nat Neurosci 2022",
+      "pmid": "35396534",
+      "doi": "10.1038/s41593-022-01059-5",
+      "used_in": ["P3b"],
+      "note": "호흡-신피질 slow oscillation PAC 근거"
+    },
+    {
+      "citation": "Lim et al. Nat Commun 16:11499 (2025)",
+      "doi": "10.1038/s41467-025-66548-4",
+      "used_in": ["P3b"],
+      "note": "임석빈 박사 논문 — 수면 중 호흡-CSF 결합 보고. ref [62]"
+    },
+    {
+      "citation": "Hauglund NK et al. Cell 2025",
+      "used_in": ["P3"],
+      "note": "ref [43] — 설치류 LC-NE → vasomotion → glymphatic 경로"
+    },
+    {
+      "citation": "Dreha-Kulaczewski S et al. J Neurosci 2015",
+      "pmid": "26019355",
+      "doi": "10.1523/JNEUROSCI.3789-14.2015",
+      "used_in": ["P3b"],
+      "note": "심호흡이 두개경막 CSF 유동을 증폭 — deep breathing→CSF 근거"
+    },
+    {
+      "citation": "Dreha-Kulaczewski S et al. Sci Rep 2017",
+      "pmid": "28835649",
+      "doi": "10.1038/s41598-017-09312-5",
+      "used_in": ["P3b"],
+      "note": "호흡이 cranial CSF flow의 primary driver임을 지지"
+    }
+  ],
+  "pubmed_corrections": {
+    "Tarasoff_Conway_2015": {
+      "pmid": "26195256",
+      "status": "verified",
+      "note": "Nat Rev Neurol — glymphatic review; Gad-MRI 한계 인용에 사용"
+    },
+    "Taoka_2017_DTI_ALPS": {
+      "pmid": "28197821",
+      "status": "verified",
+      "note": "Jpn J Radiol — DTI-ALPS 원저"
+    },
+    "Kress_2014": {
+      "pmid": "25204284",
+      "status": "verified",
+      "note": "Sci Transl Med — aging and glymphatic dysfunction"
+    },
+    "Iliff_2014_TBI_tau": {
+      "pmid": "25471560",
+      "status": "verified",
+      "note": "J Neurosci — TBI 후 tau 축적과 glymphatic 연관"
+    },
+    "Zelano_2016": {
+      "pmid": "27927961",
+      "status": "corrected",
+      "note": "초고 PMID 27927957은 오기 — 27927961이 정확"
+    },
+    "Teng_2025": {
+      "pmid": null,
+      "status": "deleted",
+      "note": "PubMed 검색 불가 — 초고에서 삭제, 대체 인용 없음"
+    },
+    "Iliff_2012_Gad_MRI": {
+      "pmid": "22904778",
+      "status": "verified",
+      "note": "Sci Transl Med — glymphatic gold standard; P4 인용"
+    }
+  },
+  "pending_revisions": {
+    "P3b_restructure_requested": {
+      "date_requested": "2026-05-25",
+      "status": "partially_incorporated",
+      "description": "사용자 요청 사항: (1) 인과관계 한계 단락을 P3b 제일 마지막으로 이동 — 완료, (2) 중간 단락에 Lim et al. 2025 및 deep breathing→CSF 인용(Dreha-Kulaczewski 2015/2017) 추가 — 완료, (3) 호흡→뇌혈류 인용(Birn 2006, Wise 2004) 추가 — 완료, (4) broadband EEG가 호흡 downstream일 수 있다는 흐름으로 재구성 — 완료",
+      "remaining": "개정된 P3b 한국어 본문의 영어 번역 및 최종 원고 반영 미완료 — 다음 세션에서 진행 필요"
+    },
+    "P4_english_finalization": {
+      "status": "pending",
+      "description": "P4 영어 본문 최종 교열 및 원고 반영 필요"
+    },
+    "full_manuscript_integration": {
+      "status": "pending",
+      "description": "P1–P5 개정 내용을 Manuscript_ver13 파일에 통합 반영 필요"
+    }
+  }
+}

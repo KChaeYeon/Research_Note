@@ -1,14 +1,45 @@
 {
-  "theme": "misc",
-  "topics": [],
-  "summary_3lines": [
-    "```json\n{\n  \"theme\": \"sleep\",\n  \"topics\": [\n    \"Sleep_InfraSlow_RSP 논문 Discussion 작성\",\n    \"P3~P5 다"
+  "theme": "sleep",
+  "topics": [
+    "Discussion P4 LC-NE infra-slow 4단락 최종본 완성",
+    "Discussion P5 Temporal sequence (RVT & EEG lead CSF ~10s) 완성",
+    "Discussion P6 Infra-slow RSP phase as glymphatic metric 완성",
+    "Research notes UI 개선 (달력 열 너비 균등화, 슬라이드 패널 확대, 이모지 크기 증대, 월간목표 섹션 추가)"
   ],
-  "qa_highlights": [],
-  "code_highlights": [],
-  "insights": [],
+  "summary_3lines": [
+    "P4 4단락 구조 확정: LC-NE 기전 사슬(tonic→infra-slow→NE→vasomotion→CSF/글림프) + LC 광범위 투사로 다중시스템 동시 변조, 4개 에이전트 리뷰 통과, 인용 28편",
+    "P5(temporal sequence 10s lag) + P6(infra-slow RSP phase as glymphatic metric) 한국어 초안 완성, 각각 3·5개 에이전트 리뷰 통과, 신규 인용 16+17편 확보",
+    "Research notes PWA 전면 재설계: journey bar·2칼럼 레이아웃·7열 달력·슬라이드 패널 구현, Python 이스케이프 버그(\\n) 수정"
+  ],
+  "qa_highlights": [
+    {
+      "q_original": "P4 infra-slow rhythm의 physiological meaning ¶3 재검토 — EEG가 CSF에 선행하는 기전 설명을 강화해줘",
+      "a_summary": "NE 위상 구조(NE↑→광대역 EEG↑ → NE↓→혈관이완→CSF↑)를 명시하여 EEG가 CSF에 선행해야 함을 위상 예측으로 설명. Bergel 2025(파충류 논문) 제거, Lecci 2017로 '자율신경계 전반 조율의 출력' 프레임 대체. 4개 에이전트 병렬 리뷰로 인과어 5건 수정.",
+      "a_original": "이러한 위상 구조는, NE 상승 위상에서의 광대역 EEG 파워 증가가 후속 NE 하강 위상의 혈관 이완 및 CSF 유입 증가에 시간적으로 선행해야 함을 예측하며..."
+    },
+    {
+      "q_original": "P5 Temporal sequence 단락을 작성해줘 — RVT & EEG가 CSF에 ~10초 선행하는 결과 해석",
+      "a_summary": "P4 bridge 문장과 연결하여 관찰된 ~10s lag의 신경생리학적 해석, 선행 연구(Fultz 2019, Kluger 2021/2023, Zelano 2016) 비교, 호흡-CSF 시간 결합 기전 논의. 3개 에이전트 리뷰, 인과어 수정 및 종 한정 표현 추가.",
+      "a_original": ""
+    },
+    {
+      "q_original": "P6 Infra-slow RSP phase as candidate glymphatic metric 단락 작성해줘",
+      "a_summary": "호흡 envelope의 infra-slow 위상이 글림프 활동의 비침습적 대리 지표로서의 가능성 논의. 5개 에이전트 리뷰 통과, 신규 인용 17편(glymphatic + RSP 관련) 확보. 'consistent with' 언어 사용 철저히 유지.",
+      "a_original": ""
+    }
+  ],
+  "code_highlights": [
+    "Python generate_note.py: Triple-quoted 문자열 내 \\n 이스케이프 — goalText.split('\\\\n') → HTML에서 '\\n'으로 출력",
+    "CSS calendar-grid-7: grid-template-columns:repeat(7,minmax(0,1fr)) + min-width:0;overflow:hidden → 열 너비 균등화",
+    "Detail panel 너비: 630px → 750px, zombie emoji font-size: 2.2rem, 월간목표 sidebar 섹션 추가"
+  ],
+  "insights": [
+    "NE 위상 구조가 EEG→CSF 선행의 기전적 설명: NE↑ 시 EEG 활성화, NE↓ 시 혈관이완→CSF 유입 → 두 이벤트 사이 ~10s lag은 이 위상 전환 시간과 일치",
+    "Bergel 2025는 파충류(lizard) 논문 — 포유류 호흡 조절 인용 불가. LC-NE 관련 인용 선택 시 종(species) 확인 필수",
+    "Python triple-quoted HTML template에서 JS 문자열 이스케이프: \\n(한 개 백슬래시) → Python이 newline으로 해석 → JS 구문 오류. 반드시 \\\\n(두 개 백슬래시) 사용"
+  ],
   "date": "2026-05-21",
   "start_time": "20260521 10:48",
   "end_time": "20260521 23:23",
-  "daily_goal": ". 오늘의 연구노트를 쓰기위해 앞으로 모든 세션에서 대화한 내용을 기억해줘"
+  "daily_goal": "Sleep-InfraSlow_RSP 논문 Discussion 한국어 초안 전체 완성 (P4~P7)"
 }
